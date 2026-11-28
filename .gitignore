@@ -1,0 +1,23 @@
+# секреты — никогда не коммитим (шаблон: .env.example)
+.env
+
+# окружение и кэш Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# результаты расчётов — пересоздаются (pipeline.py, analysis.py, python -m core.audit)
+runs/
+results/
+audit.json
+audit.md
+audit_report.md
+audit_report.json
+
+# архивы, из которых распакован модуль аудита
+*.zip
+
+# временные файлы Excel/LibreOffice
+~$*.xlsx
+.~lock.*#
